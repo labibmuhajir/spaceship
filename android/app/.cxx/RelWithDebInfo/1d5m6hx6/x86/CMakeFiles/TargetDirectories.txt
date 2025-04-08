@@ -1,0 +1,2 @@
+/Volumes/project/dev/flutter/spaceship/android/app/.cxx/RelWithDebInfo/1d5m6hx6/x86/CMakeFiles/edit_cache.dir
+/Volumes/project/dev/flutter/spaceship/android/app/.cxx/RelWithDebInfo/1d5m6hx6/x86/CMakeFiles/rebuild_cache.dir
