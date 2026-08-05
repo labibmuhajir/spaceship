@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:spaceship/component/google_ad_banner.dart';
 
 class GameOver extends StatelessWidget {
   const GameOver({super.key, required this.onRestart, required this.score});
@@ -17,6 +18,8 @@ class GameOver extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
+              GoogleAdBanner(),
+              SizedBox(height: 16,),
               Text(
                 'Score: $score',
                 style: const TextStyle(
