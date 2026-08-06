@@ -41,9 +41,9 @@ class SpaceshipGame extends FlameGame with TapCallbacks, HasCollisionDetection {
   }
 
   @override
-  void onTapUp(TapUpEvent event) {
+  void onTapDown(TapDownEvent event) {
     spaceship.fire();
-    super.onTapUp(event);
+    super.onTapDown(event);
   }
 
   JoystickComponent _createJoystick() {
